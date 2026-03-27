@@ -1,0 +1,6 @@
+flask
+pandas
+openpyxl
+lxml
+xlrd
+plotly
